@@ -1,0 +1,78 @@
+{
+ "weights": "w_i proportional to exp(-P_i), P_i = hinge penalty in negative log-likelihood units",
+ "penalty_at_fitted_points": {
+  "first": 0.059985943115767756,
+  "second": 0.34481200169986387
+ },
+ "penalty": {
+  "min": 0.015087672765559591,
+  "median": 0.6602391501430431,
+  "mean": 0.9882588049436869,
+  "max": 7.507495160097083,
+  "median_by_class": {
+   "first_fit_sequence": 0.34703229599848495,
+   "bcc_bcc_field": 0.6923766296715758,
+   "other": 0.7339100865096181
+  }
+ },
+ "pooled": {
+  "unweighted": {
+   "n": 2000,
+   "effective_sample_size": 1999.9999999999995,
+   "largest_weight": 0.0005,
+   "p_fcc": 0.6710000000000002,
+   "p_first_fit_sequence": 0.11000000000000004,
+   "p_bcc_bcc_field": 0.7875000000000003,
+   "p_other": 0.10250000000000004
+  },
+  "weighted": {
+   "n": 2000,
+   "effective_sample_size": 1527.4650590495992,
+   "largest_weight": 0.000985192385841615,
+   "p_fcc": 0.7519281506839808,
+   "p_first_fit_sequence": 0.13483239874615577,
+   "p_bcc_bcc_field": 0.7701396745190179,
+   "p_other": 0.09502792673482648
+  }
+ },
+ "run1": {
+  "unweighted": {
+   "n": 905,
+   "effective_sample_size": 904.9999999999998,
+   "largest_weight": 0.0011049723756906078,
+   "p_fcc": 0.6530386740331493,
+   "p_first_fit_sequence": 0.11712707182320445,
+   "p_bcc_bcc_field": 0.7790055248618786,
+   "p_other": 0.10386740331491717
+  },
+  "weighted": {
+   "n": 905,
+   "effective_sample_size": 676.7309959360091,
+   "largest_weight": 0.002237566921795145,
+   "p_fcc": 0.73397499585549,
+   "p_first_fit_sequence": 0.1468291145863698,
+   "p_bcc_bcc_field": 0.7549784015518843,
+   "p_other": 0.09819248386174592
+  }
+ },
+ "run2": {
+  "unweighted": {
+   "n": 1095,
+   "effective_sample_size": 1095.0,
+   "largest_weight": 0.0009132420091324201,
+   "p_fcc": 0.6858447488584476,
+   "p_first_fit_sequence": 0.10410958904109592,
+   "p_bcc_bcc_field": 0.7945205479452055,
+   "p_other": 0.10136986301369869
+  },
+  "weighted": {
+   "n": 1095,
+   "effective_sample_size": 850.8010559680503,
+   "largest_weight": 0.0017584328492596623,
+   "p_fcc": 0.7660189069249954,
+   "p_first_fit_sequence": 0.12541662752309934,
+   "p_bcc_bcc_field": 0.7820391876532966,
+   "p_other": 0.09254418482360398
+  }
+ }
+}

@@ -32,6 +32,7 @@ scripts find their inputs through relative paths.
 | `mcmc/setE_run1`, `mcmc/setE_run2` | The two ensemble-sampling runs (20 walkers, 12,000 steps each) |
 | `chapter/` | Analysis for Section 7: `compute_ensembles.py`, `compute_boundaries_first.py`, `compute_gap_shapes.py`, `compute_mode_trace.py`, `analyze_decisions.py`, their output in `chapter/data/`, and figures in `chapter/figures/` |
 | `plots/` | Scripts that draw the figures printed in the chapter from `chapter/data/` |
+| `revision/` | Analyses added in the revision of the chapter: the penalty on unreported phases evaluated on the retained vectors (`hinge_on_ensemble.py`, `reweight_results.py`) and the ranking of the candidate measurements by expected value of sample information (`evsi_ranking.py`), with their output in `revision/data/` |
 | `tests/` | Consistency checks used during the fit |
 | `env/` | The two software environments |
 
@@ -67,6 +68,9 @@ Run from the repository root.
 | 7. Boundaries, gap shapes, walker classes | `python chapter/compute_boundaries_first.py <nproc>`, `compute_gap_shapes.py <nproc>`, `compute_mode_trace.py 100 <nproc>` | sampling | minutes |
 | 8. Decisions and measurement ranking | `python chapter/analyze_decisions.py` | sampling | seconds |
 | 9. Figures | `for f in plots/*.py; do python "$f"; done` | numpy, scipy, matplotlib | seconds |
+| 10. Penalty on the retained vectors | `python revision/hinge_on_ensemble.py <nproc>` | fit | about one minute |
+| 11. Reweighted results | `python revision/reweight_results.py` | numpy | seconds |
+| 12. Ranking by expected value of sample information | `cd chapter && python ../revision/evsi_ranking.py` | sampling | seconds |
 
 Random seeds: 1105101 and 2211202 for the two sampling runs, 20261106 for the
 independent recombination and 20261107 for the local Gaussian control.
@@ -85,6 +89,17 @@ The figure of the two fitted points is drawn by `chapter/fig_two_modes.py`
 first panel for the context figure (requires `pdfcrop`, `pypdf` and
 `reportlab`).
 
+Stages 10 to 12 were added in the revision of the chapter. Stage 10 evaluates
+the penalty of stages 2 and 3 at each of the 2,000 retained vectors, and stage
+11 weights each vector by the exponential of minus its penalty, which gives
+the results for the posterior that includes the penalty without new sampling
+(`revision/data/reweight_results.json`). Stage 12 uses the hypothetical
+observations and weights of stage 8, with the same seed, and reproduces the
+values of the variance criterion in `chapter_numbers.json` before it computes
+the expected value of sample information for a loss of one for an incorrect
+classification as single-phase FCC and of zero otherwise
+(`revision/data/evsi_ranking.json`).
+
 ## Environments
 
 Installation commands for both environments are in
@@ -97,7 +112,13 @@ Installation commands for both environments are in
   pycalphad (`github.com/pycalphad/pycalphad`, commit `9a6939d`), and the hinge
   penalty of PhaseForge+ (`github.com/dogusariturk/PhaseForgePlus`). The hinge
   module was last changed before the fit in commit `965f8ad` (2026-10-31), and
-  commit `c66656f` (2026-10-31) is the snapshot pinned in later reruns.
+  commit `c66656f` (2026-10-31) is the snapshot pinned in later reruns. Both
+  commits belong to the development history that preceded the merge of the
+  module into the public repository, and they cannot be checked out from it.
+  The public `main` (commit `6870b94`, with the hinge module of commit
+  `e186cfa`) returns the same penalty (0.060 and 0.345) and the same log
+  posterior (-6153.70 and -6149.93) at the two fitted points, and it is the
+  version used for stage 10.
 
 ## What has been verified from this repository
 

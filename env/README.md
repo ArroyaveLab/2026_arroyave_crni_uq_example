@@ -19,13 +19,16 @@ ESPEI 0.9.0, pycalphad 0.11.2, emcee 2.2.1, arviz 0.23.4).
 python3.12 -m venv .venv-fit
 .venv-fit/bin/pip install -r env/espei-pr268-freeze.txt
 git clone https://github.com/dogusariturk/PhaseForgePlus.git
-git -C PhaseForgePlus checkout c66656f
+git -C PhaseForgePlus checkout 6870b94
 export PYTHONPATH="$PWD/PhaseForgePlus/src:$PYTHONPATH"
 ```
 
 `espei-pr268-freeze.txt` installs ESPEI and pycalphad from the two source
 commits listed in the main README. PhaseForge+ was used from a source
 checkout, so it is added to the import path and is not in the package list.
+Commit `6870b94` is the public version that reproduces the penalty at the two
+fitted points (see the main README); the snapshot used in earlier reruns,
+`c66656f`, is not part of the public history.
 
 ## Figures (stage 9)
 

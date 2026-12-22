@@ -1,0 +1,942 @@
+{
+ "loss": "0-1 loss on the classification as single-phase FCC",
+ "max_abs_difference_dU_map_from_chapter_numbers": 3.686287386450715e-17,
+ "ranking": [
+  {
+   "i": 0,
+   "kind": "x_bcc_boundary",
+   "T": 1300.0,
+   "x_Ni": null,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": 0.044067774912158596,
+     "evsi_point_se_boot": 0.002472515698685408,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.06751785961933085,
+     "evsi_map_se_boot": 0.001995446912428319,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.027962171100321842,
+     "dU_map": 0.03278991506972126,
+     "frac_decision_changes": 0.06
+    },
+    "microanalysis_prior": {
+     "evsi_point": 0.04290244080736065,
+     "evsi_point_se_boot": 0.002720443811893431,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.07937871867586727,
+     "evsi_map_se_boot": 0.001911462882063211,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.031355197436683496,
+     "dU_map": 0.03768648816415529,
+     "frac_decision_changes": 0.061
+    }
+   }
+  },
+  {
+   "i": 1,
+   "kind": "x_bcc_boundary",
+   "T": 1350.0,
+   "x_Ni": null,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": 0.05548742411954127,
+     "evsi_point_se_boot": 0.002658025215436297,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.08754174648301492,
+     "evsi_map_se_boot": 0.0017977395837654635,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.03581944795813016,
+     "dU_map": 0.04137405184424364,
+     "frac_decision_changes": 0.0695
+    },
+    "microanalysis_prior": {
+     "evsi_point": 0.057194827181611216,
+     "evsi_point_se_boot": 0.002837651412883668,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.09558327133505189,
+     "evsi_map_se_boot": 0.0020881553505223273,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.03931423918207588,
+     "dU_map": 0.045203929282717825,
+     "frac_decision_changes": 0.069
+    }
+   }
+  },
+  {
+   "i": 2,
+   "kind": "x_bcc_boundary",
+   "T": 1400.0,
+   "x_Ni": null,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": 0.0843513361682656,
+     "evsi_point_se_boot": 0.002569076442202377,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.10621441634978274,
+     "evsi_map_se_boot": 0.0016265071358506457,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.05052108341691888,
+     "dU_map": 0.048511043285650784,
+     "frac_decision_changes": 0.091
+    },
+    "microanalysis_prior": {
+     "evsi_point": 0.085140258088877,
+     "evsi_point_se_boot": 0.0028555910782206147,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.10953028225394348,
+     "evsi_map_se_boot": 0.0014833620280158655,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.05285411209340102,
+     "dU_map": 0.0505207729353917,
+     "frac_decision_changes": 0.097
+    }
+   }
+  },
+  {
+   "i": 3,
+   "kind": "x_bcc_boundary",
+   "T": 1450.0,
+   "x_Ni": null,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": 0.12015972686733263,
+     "evsi_point_se_boot": 0.0020547790019945994,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.1058119254906828,
+     "evsi_map_se_boot": 0.001432108039881523,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.06462297051257487,
+     "dU_map": 0.04833273161054408,
+     "frac_decision_changes": 0.1235
+    },
+    "microanalysis_prior": {
+     "evsi_point": 0.11858876367682032,
+     "evsi_point_se_boot": 0.0024085787209450794,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.1070362014157098,
+     "evsi_map_se_boot": 0.0015039073426135956,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.06557217811706736,
+     "dU_map": 0.050311081538956054,
+     "frac_decision_changes": 0.1215
+    }
+   }
+  },
+  {
+   "i": 4,
+   "kind": "x_bcc_boundary",
+   "T": 1500.0,
+   "x_Ni": null,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": 0.1515663358271818,
+     "evsi_point_se_boot": 0.0018456605108871718,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.11130402122112293,
+     "evsi_map_se_boot": 0.0013843970237418133,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.08095934292238965,
+     "dU_map": 0.051577722311437896,
+     "frac_decision_changes": 0.16266266266266266
+    },
+    "microanalysis_prior": {
+     "evsi_point": 0.15147634465714901,
+     "evsi_point_se_boot": 0.0018534174378656164,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.11337535712902877,
+     "evsi_map_se_boot": 0.0015752172593480624,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.08193241863692305,
+     "dU_map": 0.05322600446983944,
+     "frac_decision_changes": 0.16266266266266266
+    }
+   }
+  },
+  {
+   "i": 5,
+   "kind": "x_bcc_boundary",
+   "T": 1550.0,
+   "x_Ni": null,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": 0.16430801492900535,
+     "evsi_point_se_boot": 0.0017535236426648253,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.12061227138065589,
+     "evsi_map_se_boot": 0.001302174694209692,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.09029149491739205,
+     "dU_map": 0.055633801149422596,
+     "frac_decision_changes": 0.207
+    },
+    "microanalysis_prior": {
+     "evsi_point": 0.16616053611716666,
+     "evsi_point_se_boot": 0.0019131679946988583,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.12348396905779666,
+     "evsi_map_se_boot": 0.0012696570128454298,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.09257225086055776,
+     "dU_map": 0.05770177939306734,
+     "frac_decision_changes": 0.2095
+    }
+   }
+  },
+  {
+   "i": 6,
+   "kind": "x_fcc_boundary",
+   "T": 1300.0,
+   "x_Ni": null,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": 0.08868539020463975,
+     "evsi_point_se_boot": 0.003439116660102946,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.16264284601317527,
+     "evsi_map_se_boot": 0.001957023190114269,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.06208532454075044,
+     "dU_map": 0.08508058696132056,
+     "frac_decision_changes": 0.2935
+    },
+    "microanalysis_prior": {
+     "evsi_point": 0.10372132341778985,
+     "evsi_point_se_boot": 0.0037543749592307773,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.18189360901060575,
+     "evsi_map_se_boot": 0.001804796901028481,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.06973054785492705,
+     "dU_map": 0.0969330093867289,
+     "frac_decision_changes": 0.3315
+    }
+   }
+  },
+  {
+   "i": 7,
+   "kind": "x_fcc_boundary",
+   "T": 1350.0,
+   "x_Ni": null,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": 0.09873460880221237,
+     "evsi_point_se_boot": 0.003600855176835959,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.1669650751296894,
+     "evsi_map_se_boot": 0.0018892184369954138,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.0669778476529227,
+     "dU_map": 0.08718672812165289,
+     "frac_decision_changes": 0.298
+    },
+    "microanalysis_prior": {
+     "evsi_point": 0.11708596726578747,
+     "evsi_point_se_boot": 0.0034458236026998147,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.18890408401618808,
+     "evsi_map_se_boot": 0.0016488448304292542,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.07658500180353073,
+     "dU_map": 0.10046164443380268,
+     "frac_decision_changes": 0.3305
+    }
+   }
+  },
+  {
+   "i": 8,
+   "kind": "x_fcc_boundary",
+   "T": 1400.0,
+   "x_Ni": null,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": 0.1162964757782357,
+     "evsi_point_se_boot": 0.0035736515473246363,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.17302620894157406,
+     "evsi_map_se_boot": 0.0016908201694600523,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.07736018609771941,
+     "dU_map": 0.08993992841906978,
+     "frac_decision_changes": 0.2765
+    },
+    "microanalysis_prior": {
+     "evsi_point": 0.13163029600907425,
+     "evsi_point_se_boot": 0.0034902864327431976,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.1931039200297546,
+     "evsi_map_se_boot": 0.001652114392754595,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.08549505201538293,
+     "dU_map": 0.10206449611929698,
+     "frac_decision_changes": 0.2955
+    }
+   }
+  },
+  {
+   "i": 9,
+   "kind": "x_fcc_boundary",
+   "T": 1450.0,
+   "x_Ni": null,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": 0.13861610038650515,
+     "evsi_point_se_boot": 0.003540215543014199,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.17274582095741417,
+     "evsi_map_se_boot": 0.001830671639017871,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.09341108412864044,
+     "dU_map": 0.09021252040300849,
+     "frac_decision_changes": 0.2375
+    },
+    "microanalysis_prior": {
+     "evsi_point": 0.14662753797952946,
+     "evsi_point_se_boot": 0.0041299320798824255,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.18890906289799864,
+     "evsi_map_se_boot": 0.0018089727074478543,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.09838979569749312,
+     "dU_map": 0.10024686827460294,
+     "frac_decision_changes": 0.254
+    }
+   }
+  },
+  {
+   "i": 10,
+   "kind": "x_fcc_boundary",
+   "T": 1500.0,
+   "x_Ni": null,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": 0.16005278275829193,
+     "evsi_point_se_boot": 0.003401098416149288,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.17033210153262174,
+     "evsi_map_se_boot": 0.0016230278473693498,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.10512937774271489,
+     "dU_map": 0.08968804959496554,
+     "frac_decision_changes": 0.22872872872872874
+    },
+    "microanalysis_prior": {
+     "evsi_point": 0.16254724064149126,
+     "evsi_point_se_boot": 0.003345826725825024,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.18115413981257097,
+     "evsi_map_se_boot": 0.0017355487684672741,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.1077927721232465,
+     "dU_map": 0.09712387060141867,
+     "frac_decision_changes": 0.24874874874874875
+    }
+   }
+  },
+  {
+   "i": 11,
+   "kind": "x_fcc_boundary",
+   "T": 1550.0,
+   "x_Ni": null,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": 0.16927344605025144,
+     "evsi_point_se_boot": 0.0031046581731854397,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.1641905979867893,
+     "evsi_map_se_boot": 0.0015788252086003048,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.10804138776453197,
+     "dU_map": 0.08616535268676986,
+     "frac_decision_changes": 0.226
+    },
+    "microanalysis_prior": {
+     "evsi_point": 0.1684512722911194,
+     "evsi_point_se_boot": 0.003357437672186964,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.17182884157992698,
+     "evsi_map_se_boot": 0.0019332845386952336,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.10940108867515613,
+     "dU_map": 0.09204617988719942,
+     "frac_decision_changes": 0.239
+    }
+   }
+  },
+  {
+   "i": 12,
+   "kind": "mu_Cr_bcc_field",
+   "T": 1300.0,
+   "x_Ni": 0.1,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": -6.444616125086178e-05,
+     "evsi_point_se_boot": 5.9512166042113295e-05,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": -4.725077827109475e-05,
+     "evsi_map_se_boot": 5.0569027094035514e-05,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": -1.4948380225920932e-05,
+     "dU_map": -1.6451310853038414e-06,
+     "frac_decision_changes": 0.0
+    },
+    "emf_prior": {
+     "evsi_point": -0.00038707604630108214,
+     "evsi_point_se_boot": 0.00035154934641671513,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": -2.4037469582675387e-05,
+     "evsi_map_se_boot": 0.0002835190236998329,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.00011627473724168391,
+     "dU_map": 0.0002299868602646804,
+     "frac_decision_changes": 0.0
+    }
+   }
+  },
+  {
+   "i": 13,
+   "kind": "mu_Cr_bcc_field",
+   "T": 1300.0,
+   "x_Ni": 0.2,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": 4.501515506375098e-05,
+     "evsi_point_se_boot": 6.109720255469254e-05,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 4.0892854718385993e-05,
+     "evsi_map_se_boot": 4.938334285465447e-05,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 2.3225121524556025e-05,
+     "dU_map": 1.6022360077166953e-05,
+     "frac_decision_changes": 0.0
+    },
+    "emf_prior": {
+     "evsi_point": 0.0004544377209213294,
+     "evsi_point_se_boot": 0.0003522685987428011,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.0006191227635351966,
+     "evsi_map_se_boot": 0.0002631118643480171,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.0003925676363055741,
+     "dU_map": 0.0003470885508458643,
+     "frac_decision_changes": 0.0
+    }
+   }
+  },
+  {
+   "i": 14,
+   "kind": "mu_Cr_bcc_field",
+   "T": 1300.0,
+   "x_Ni": 0.3,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": -6.59914127348914e-05,
+     "evsi_point_se_boot": 5.849808559826324e-05,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": -4.855264950079863e-05,
+     "evsi_map_se_boot": 4.5622373928903484e-05,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": -1.576424024951617e-05,
+     "dU_map": -2.189569283217452e-06,
+     "frac_decision_changes": 0.0
+    },
+    "emf_prior": {
+     "evsi_point": -0.0005399190404650761,
+     "evsi_point_se_boot": 0.00033438357802174944,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": -0.00016827081591967106,
+     "evsi_map_se_boot": 0.00025693154392382895,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 4.992010354576415e-05,
+     "dU_map": 0.00019103080554416785,
+     "frac_decision_changes": 0.0
+    }
+   }
+  },
+  {
+   "i": 15,
+   "kind": "mu_Cr_bcc_field",
+   "T": 1400.0,
+   "x_Ni": 0.1,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": -1.3967220546672932e-05,
+     "evsi_point_se_boot": 5.356241337247486e-05,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": -9.254578447496497e-06,
+     "evsi_map_se_boot": 3.957219797460326e-05,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 7.504048536999264e-07,
+     "dU_map": 3.2803144299764497e-06,
+     "frac_decision_changes": 0.0
+    },
+    "emf_prior": {
+     "evsi_point": -0.00026973906903490704,
+     "evsi_point_se_boot": 0.0003097890515928652,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": -7.623569210128225e-05,
+     "evsi_map_se_boot": 0.00023799446058111578,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 8.771187513764711e-05,
+     "dU_map": 0.0001348326510311748,
+     "frac_decision_changes": 0.0
+    }
+   }
+  },
+  {
+   "i": 16,
+   "kind": "mu_Cr_bcc_field",
+   "T": 1400.0,
+   "x_Ni": 0.2,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": 0.00018507397793261088,
+     "evsi_point_se_boot": 0.0001242640380272108,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.0001562704010648738,
+     "evsi_map_se_boot": 9.719111234600209e-05,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 9.503658554760319e-05,
+     "dU_map": 6.0233006724863536e-05,
+     "frac_decision_changes": 0.0
+    },
+    "emf_prior": {
+     "evsi_point": 0.0003916353626099042,
+     "evsi_point_se_boot": 0.0007609984614945977,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.0018735377965664194,
+     "evsi_map_se_boot": 0.0005493841134705853,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.0012133562944069698,
+     "dU_map": 0.0011180898553486973,
+     "frac_decision_changes": 0.0
+    }
+   }
+  },
+  {
+   "i": 17,
+   "kind": "mu_Cr_bcc_field",
+   "T": 1400.0,
+   "x_Ni": 0.3,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": -0.00016802883746760123,
+     "evsi_point_se_boot": 0.0001672255316760114,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": -0.000108609503038045,
+     "evsi_map_se_boot": 0.00013573676490092815,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": -4.160031376626572e-06,
+     "dU_map": 2.7949364452800607e-05,
+     "frac_decision_changes": 0.0
+    },
+    "emf_prior": {
+     "evsi_point": -0.0016453076873175555,
+     "evsi_point_se_boot": 0.0008701169478756742,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.001982567194591878,
+     "evsi_map_se_boot": 0.0006985167730142023,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.0011378339192239517,
+     "dU_map": 0.0015050525796223013,
+     "frac_decision_changes": 0.0
+    }
+   }
+  },
+  {
+   "i": 18,
+   "kind": "mu_Cr_bcc_field",
+   "T": 1500.0,
+   "x_Ni": 0.1,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": -3.970157724036733e-05,
+     "evsi_point_se_boot": 4.8232925760860964e-05,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": -2.8325535817607606e-05,
+     "evsi_map_se_boot": 3.332401049646455e-05,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": -8.998736775012173e-06,
+     "dU_map": -1.944430469941194e-06,
+     "frac_decision_changes": 0.0
+    },
+    "emf_prior": {
+     "evsi_point": -0.00015914117006102186,
+     "evsi_point_se_boot": 0.0003029821578280868,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": -4.830081990889284e-05,
+     "evsi_map_se_boot": 0.00019289838884221968,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.00010260861537508825,
+     "dU_map": 0.00010230695002522161,
+     "frac_decision_changes": 0.0
+    }
+   }
+  },
+  {
+   "i": 19,
+   "kind": "mu_Cr_bcc_field",
+   "T": 1500.0,
+   "x_Ni": 0.2,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": -0.00013996542157625923,
+     "evsi_point_se_boot": 0.00016005393865356352,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": -9.168507717563043e-05,
+     "evsi_map_se_boot": 0.00011669105834582655,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 2.670780113983584e-06,
+     "dU_map": 2.101052285694016e-05,
+     "frac_decision_changes": 0.0
+    },
+    "emf_prior": {
+     "evsi_point": -0.0008093461717654992,
+     "evsi_point_se_boot": 0.0009461449885419433,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.0018995363842093953,
+     "evsi_map_se_boot": 0.0006141263998140031,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.001360942150791411,
+     "dU_map": 0.0012152186037527601,
+     "frac_decision_changes": 0.0
+    }
+   }
+  },
+  {
+   "i": 20,
+   "kind": "mu_Cr_bcc_field",
+   "T": 1500.0,
+   "x_Ni": 0.3,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": -4.489119010810311e-05,
+     "evsi_point_se_boot": 0.00025589733211108586,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 4.6277484601245536e-05,
+     "evsi_map_se_boot": 0.00021422727668000288,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.00012857884940112307,
+     "dU_map": 0.00012866624866245124,
+     "frac_decision_changes": 0.0
+    },
+    "emf_prior": {
+     "evsi_point": 0.00034992590559287896,
+     "evsi_point_se_boot": 0.0013406692365750305,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.008391088430653738,
+     "evsi_map_se_boot": 0.000880562906604116,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.0038493940959647144,
+     "dU_map": 0.00359060899138286,
+     "frac_decision_changes": 0.0
+    }
+   }
+  },
+  {
+   "i": 21,
+   "kind": "mu_Cr_fcc_field",
+   "T": 1300.0,
+   "x_Ni": 0.6,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": 0.00011594446100171468,
+     "evsi_point_se_boot": 0.00016465715205368862,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.000714259180620072,
+     "evsi_map_se_boot": 0.00014026961294285323,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.00010672597790326033,
+     "dU_map": 0.0005637585791133659,
+     "frac_decision_changes": 0.0
+    },
+    "emf_prior": {
+     "evsi_point": -0.003192518012299839,
+     "evsi_point_se_boot": 0.002201550013418296,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.014748367094315047,
+     "evsi_map_se_boot": 0.0017122732312422125,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.008607960063770986,
+     "dU_map": 0.013020328747829546,
+     "frac_decision_changes": 0.0
+    }
+   }
+  },
+  {
+   "i": 22,
+   "kind": "mu_Cr_fcc_field",
+   "T": 1300.0,
+   "x_Ni": 0.7,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": 0.0041923147052590395,
+     "evsi_point_se_boot": 0.0018199078803167864,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.022510132028513333,
+     "evsi_map_se_boot": 0.0009646698043249888,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.008341550465892134,
+     "dU_map": 0.008155869847444458,
+     "frac_decision_changes": 0.0365
+    },
+    "emf_prior": {
+     "evsi_point": 0.11929266295766462,
+     "evsi_point_se_boot": 0.0025065903066672267,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.14949700563478704,
+     "evsi_map_se_boot": 0.0013141156347200728,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.06967829701942033,
+     "dU_map": 0.07171555520408307,
+     "frac_decision_changes": 0.3295
+    }
+   }
+  },
+  {
+   "i": 23,
+   "kind": "mu_Cr_fcc_field",
+   "T": 1300.0,
+   "x_Ni": 0.8,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": 0.0004997386553136939,
+     "evsi_point_se_boot": 0.0005526056715692872,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.0015309541294296564,
+     "evsi_map_se_boot": 0.0004160443863509413,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.0009228815255608314,
+     "dU_map": 0.0008181015355744892,
+     "frac_decision_changes": 0.0
+    },
+    "emf_prior": {
+     "evsi_point": 0.005419096895866789,
+     "evsi_point_se_boot": 0.0017938452494179857,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.027403209323453893,
+     "evsi_map_se_boot": 0.000809824319828939,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.009130214230878758,
+     "dU_map": 0.009366377038853985,
+     "frac_decision_changes": 0.0555
+    }
+   }
+  },
+  {
+   "i": 24,
+   "kind": "mu_Cr_fcc_field",
+   "T": 1400.0,
+   "x_Ni": 0.6,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": -0.0001270147801482262,
+     "evsi_point_se_boot": 0.00015203881546698564,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.00027459374677669393,
+     "evsi_map_se_boot": 0.0001403559656176557,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 3.010051785323764e-06,
+     "dU_map": 0.0002743597653041274,
+     "frac_decision_changes": 0.0
+    },
+    "emf_prior": {
+     "evsi_point": 0.00100454001974844,
+     "evsi_point_se_boot": 0.001829271390264288,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.012342255776312568,
+     "evsi_map_se_boot": 0.0014217253250557468,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.007130995760909892,
+     "dU_map": 0.010082359393723983,
+     "frac_decision_changes": 0.0
+    }
+   }
+  },
+  {
+   "i": 25,
+   "kind": "mu_Cr_fcc_field",
+   "T": 1400.0,
+   "x_Ni": 0.7,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": 0.00357540544544933,
+     "evsi_point_se_boot": 0.001759169182066781,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.017956994502304233,
+     "evsi_map_se_boot": 0.0010182111742981805,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.0070276541633623735,
+     "dU_map": 0.006573522181724856,
+     "frac_decision_changes": 0.017
+    },
+    "emf_prior": {
+     "evsi_point": 0.11767815564744913,
+     "evsi_point_se_boot": 0.002887901049619542,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.14428186529119405,
+     "evsi_map_se_boot": 0.0014075510449144575,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.0700565122338663,
+     "dU_map": 0.06976118678339552,
+     "frac_decision_changes": 0.31
+    }
+   }
+  },
+  {
+   "i": 26,
+   "kind": "mu_Cr_fcc_field",
+   "T": 1400.0,
+   "x_Ni": 0.8,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": -0.00019685667943996788,
+     "evsi_point_se_boot": 0.00036027017032021425,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.0003651185030219669,
+     "evsi_map_se_boot": 0.00021206196758343938,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.00017799907311860652,
+     "dU_map": 0.00033036615274359415,
+     "frac_decision_changes": 0.0
+    },
+    "emf_prior": {
+     "evsi_point": 0.0018333094255541624,
+     "evsi_point_se_boot": 0.0014124827620683386,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.017891675245587216,
+     "evsi_map_se_boot": 0.0005932253035948257,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.0045461268850318926,
+     "dU_map": 0.005648120321060712,
+     "frac_decision_changes": 0.0345
+    }
+   }
+  },
+  {
+   "i": 27,
+   "kind": "mu_Cr_fcc_field",
+   "T": 1500.0,
+   "x_Ni": 0.6,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": 0.00026199992841447633,
+     "evsi_point_se_boot": 0.00018102110022378098,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.0004469006550638138,
+     "evsi_map_se_boot": 0.00014285145355158902,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.0001609617379048356,
+     "dU_map": 0.0002537378573462812,
+     "frac_decision_changes": 0.0
+    },
+    "emf_prior": {
+     "evsi_point": 0.0003879946176230121,
+     "evsi_point_se_boot": 0.0015563998000263134,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.008246894524176136,
+     "evsi_map_se_boot": 0.0011562230626356923,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.004522045258458507,
+     "dU_map": 0.006470199141258959,
+     "frac_decision_changes": 0.0
+    }
+   }
+  },
+  {
+   "i": 28,
+   "kind": "mu_Cr_fcc_field",
+   "T": 1500.0,
+   "x_Ni": 0.7,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": -0.0006967401803119276,
+     "evsi_point_se_boot": 0.0014232566157088666,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.011540334652073502,
+     "evsi_map_se_boot": 0.000793432750592438,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.004258162279341393,
+     "dU_map": 0.004413667260513093,
+     "frac_decision_changes": 0.0115
+    },
+    "emf_prior": {
+     "evsi_point": 0.0965093595752081,
+     "evsi_point_se_boot": 0.002723057520476202,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.1267732135818041,
+     "evsi_map_se_boot": 0.0016473999129188413,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.06027454610519503,
+     "dU_map": 0.059632836097652187,
+     "frac_decision_changes": 0.311
+    }
+   }
+  },
+  {
+   "i": 29,
+   "kind": "mu_Cr_fcc_field",
+   "T": 1500.0,
+   "x_Ni": 0.8,
+   "by_sigma": {
+    "calibrated_unknown": {
+     "evsi_point": 0.00023366050333873602,
+     "evsi_point_se_boot": 0.0002963268039062142,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.00024048011330818358,
+     "evsi_map_se_boot": 0.00018203134945949374,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.00023827920071803343,
+     "dU_map": 0.00018948068524904382,
+     "frac_decision_changes": 0.0
+    },
+    "emf_prior": {
+     "evsi_point": 0.018974186605136757,
+     "evsi_point_se_boot": 0.0014057149512869405,
+     "risk_point_now": 0.32899999999999996,
+     "evsi_map": 0.022107647169593077,
+     "evsi_map_se_boot": 0.0007805404665157564,
+     "risk_map_now": 0.34567818740399386,
+     "dU_point": 0.011223612171850084,
+     "dU_map": 0.008167471067735244,
+     "frac_decision_changes": 0.047
+    }
+   }
+  }
+ ],
+ "comparison": {
+  "calibrated_unknown": {
+   "spearman_evsi_map_vs_dU_map": 0.9813125695216908,
+   "spearman_evsi_point_vs_dU_point": 0.8820912124582869,
+   "spearman_evsi_point_vs_evsi_map": 0.8620689655172413,
+   "spearman_evsi_point_vs_dU_map": 0.8264738598442714,
+   "top5_evsi_point": [
+    "x_fcc_boundary T=1550 (0.1693)",
+    "x_bcc_boundary T=1550 (0.1643)",
+    "x_fcc_boundary T=1500 (0.1601)",
+    "x_bcc_boundary T=1500 (0.1516)",
+    "x_fcc_boundary T=1450 (0.1386)"
+   ],
+   "top5_evsi_map": [
+    "x_fcc_boundary T=1400 (0.1730)",
+    "x_fcc_boundary T=1450 (0.1727)",
+    "x_fcc_boundary T=1500 (0.1703)",
+    "x_fcc_boundary T=1350 (0.1670)",
+    "x_fcc_boundary T=1550 (0.1642)"
+   ],
+   "top5_dU_point": [
+    "x_fcc_boundary T=1550 (0.1080)",
+    "x_fcc_boundary T=1500 (0.1051)",
+    "x_fcc_boundary T=1450 (0.0934)",
+    "x_bcc_boundary T=1550 (0.0903)",
+    "x_bcc_boundary T=1500 (0.0810)"
+   ],
+   "top5_dU_map": [
+    "x_fcc_boundary T=1450 (0.0902)",
+    "x_fcc_boundary T=1400 (0.0899)",
+    "x_fcc_boundary T=1500 (0.0897)",
+    "x_fcc_boundary T=1350 (0.0872)",
+    "x_fcc_boundary T=1550 (0.0862)"
+   ]
+  }
+ }
+}

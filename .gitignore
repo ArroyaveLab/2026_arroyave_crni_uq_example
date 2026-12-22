@@ -2,3 +2,5 @@ __pycache__/
 .DS_Store
 chapter/cache/
 *_ref_*.npy
+.venv-fit/
+PhaseForgePlus/
