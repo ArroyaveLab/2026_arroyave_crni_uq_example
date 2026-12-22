@@ -3,7 +3,8 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24572122.svg)](https://doi.org/10.5281/zenodo.24572122)
 
 Version 1.0.0 is archived at https://doi.org/10.5281/zenodo.24572123; the DOI
-10.5281/zenodo.24572122 resolves to the latest version.
+10.5281/zenodo.24572122 resolves to the latest version. Version 1.1.0 adds
+the analyses of the revised chapter (`revision/`, stages 10 to 12).
 
 Data and plotting scripts for the computational example (Section 7) of
 

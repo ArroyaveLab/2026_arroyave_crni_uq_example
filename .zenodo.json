@@ -1,7 +1,7 @@
 {
   "title": "Cr-Ni uncertainty-analysis example: data and scripts",
   "upload_type": "dataset",
-  "description": "Processed results and plotting scripts for the Cr-Ni computational example of the chapter 'Beyond Quantification: Propagating and Exploiting CALPHAD Uncertainty in Materials Design' (Uncertainty Quantification in Multiscale Materials Modeling, 2nd ed., Elsevier). Includes the sampled parameter vectors, the independently recombined and local Gaussian ensembles, FCC-frequency maps, phase-boundary percentiles, sampling diagnostics and the ranking of 30 candidate measurements.",
+  "description": "Processed results and plotting scripts for the Cr-Ni computational example of the chapter 'Beyond Quantification: Propagating and Exploiting CALPHAD Uncertainty in Materials Design' (Uncertainty Quantification in Multiscale Materials Modeling, 2nd ed., Elsevier). Includes the sampled parameter vectors, the independently recombined and local Gaussian ensembles, FCC-frequency maps, phase-boundary percentiles, sampling diagnostics and the ranking of 30 candidate measurements. Version 1.1.0 adds the analyses of the revised chapter: the penalty on unreported phases evaluated on the retained parameter vectors, the reweighted results, and the ranking of the candidate measurements by expected value of sample information.",
   "creators": [{"name": "Arróyave, Raymundo", "affiliation": "Texas A&M University", "orcid": "0000-0001-7548-8686"}],
   "license": "CC-BY-4.0",
   "keywords": ["CALPHAD", "uncertainty quantification", "Cr-Ni", "ESPEI", "pycalphad"]
